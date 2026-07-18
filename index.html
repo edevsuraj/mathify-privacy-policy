@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Privacy Policy | Mathify</title>
+
+  <meta
+    name="description"
+    content="Privacy Policy for Mathify, a mathematics learning application developed by Suraj."
+  >
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2563eb">
+
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --background: #f8fafc;
+      --surface: #ffffff;
+      --text: #172033;
+      --text-secondary: #5b6474;
+      --border: #e2e8f0;
+      --success: #15803d;
+      --radius-large: 24px;
+      --radius-medium: 14px;
+      --shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.11), transparent 32rem),
+        var(--background);
+      font-family:
+        Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 3px solid rgba(37, 99, 235, 0.24);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .site-header {
+      padding: 56px 20px 104px;
+      color: #ffffff;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    }
+
+    .header-content {
+      width: min(900px, 100%);
+      margin: 0 auto;
+    }
+
+    .icon { 
+        width: 100px;
+    }
+
+    .app-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 80px;
+      height: 80px;
+      margin-bottom: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+      font-size: 27px;
+      font-weight: 800;
+      backdrop-filter: blur(8px);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(36px, 7vw, 58px);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+    }
+
+    .subtitle {
+      max-width: 650px;
+      margin: 18px 0 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 17px;
+    }
+
+    .effective-date {
+      display: inline-flex;
+      margin-top: 24px;
+      padding: 8px 13px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    main {
+      width: min(900px, calc(100% - 32px));
+      margin: -62px auto 70px;
+      position: relative;
+    }
+
+    .policy {
+      padding: clamp(24px, 5vw, 54px);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      border-radius: var(--radius-large);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .summary {
+      margin-bottom: 38px;
+      padding: 20px;
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius-medium);
+      background: var(--primary-soft);
+    }
+
+    .summary strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--primary-dark);
+      font-size: 17px;
+    }
+
+    .summary p {
+      margin: 0;
+    }
+
+    section {
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      scroll-margin-top: 24px;
+    }
+
+    section:first-of-type {
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    section:last-child {
+      padding-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 13px;
+      color: var(--text);
+      font-size: clamp(21px, 4vw, 26px);
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+    }
+
+    p {
+      margin: 0 0 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 13px 0 18px;
+      padding-left: 23px;
+    }
+
+    li {
+      margin: 8px 0;
+      padding-left: 4px;
+    }
+
+    .local-notice {
+      padding: 16px 18px;
+      border-left: 4px solid var(--success);
+      border-radius: 0 10px 10px 0;
+      background: #f0fdf4;
+      color: #14532d;
+    }
+
+    .contact-card {
+      margin-top: 18px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-medium);
+      background: #f8fafc;
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 12px;
+      padding: 7px 0;
+    }
+
+    .contact-label {
+      color: var(--text-secondary);
+      font-weight: 700;
+    }
+
+    footer {
+      width: min(900px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 0 0 38px;
+      color: var(--text-secondary);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .site-header {
+        padding: 38px 18px 88px;
+      }
+
+      main {
+        width: min(100% - 22px, 900px);
+        margin-top: -52px;
+      }
+
+      .policy {
+        padding: 25px 20px;
+        border-radius: 19px;
+      }
+
+      section {
+        padding: 25px 0;
+      }
+
+      .contact-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .site-header {
+        padding: 30px 0;
+        color: #000000;
+        background: #ffffff;
+      }
+
+      .eyebrow,
+      .subtitle,
+      .effective-date {
+        color: #000000;
+      }
+
+      .app-mark {
+        display: none;
+      }
+
+      main {
+        width: 100%;
+        margin: 0;
+      }
+
+      .policy {
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      footer {
+        width: 100%;
+      }
+
+      a {
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="app-mark" aria-hidden="true"><img src="./icon.png" alt="" class="icon"></div>
+      <p class="eyebrow">Mathify</p>
+      <h1>Privacy Policy</h1>
+
+      <p class="subtitle">
+        This policy explains how information is handled when you use the
+        Mathify mathematics learning application.
+      </p>
+
+      <div class="effective-date">
+        Effective date: July 17, 2026
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="policy">
+      <div class="summary">
+        <strong>Privacy at a glance</strong>
+        <p>
+          Mathify does not require an account. Learning progress and calculator
+          history are stored locally on your device. Optional rewarded
+          advertisements are provided through Google Mobile Ads.
+        </p>
+      </div>
+
+      <section id="introduction">
+        <h2>1. Introduction</h2>
+
+        <p>
+          Mathify is a mathematics learning application developed by Suraj
+          (“we,” “our,” or “us”). This Privacy Policy explains what information
+          is handled when you use Mathify, why it is used, and the choices
+          available to you.
+        </p>
+
+        <p>
+          By using Mathify, you acknowledge the practices described in this
+          Privacy Policy.
+        </p>
+      </section>
+
+      <section id="local-information">
+        <h2>2. Information Stored on Your Device</h2>
+
+        <p>
+          Mathify does not require you to create an account or provide your
+          name, email address, phone number, address, or payment information.
+        </p>
+
+        <p>
+          To provide its features, Mathify may store the following information
+          locally on your device:
+        </p>
+
+        <ul>
+          <li>Quiz answers, results, scores, and learning statistics</li>
+          <li>Practice and completed-session history</li>
+          <li>Calculator history and descriptions you choose to enter</li>
+          <li>Game progress and high scores</li>
+          <li>Rewarded-ad limits and earned bonus lives</li>
+          <li>App preferences and applicable consent choices</li>
+        </ul>
+
+        <p class="local-notice">
+          This locally stored learning and calculator information is not
+          uploaded by Mathify to our own servers.
+        </p>
+      </section>
+
+      <section id="advertising">
+        <h2>3. Advertising and Third-Party Data Processing</h2>
+
+        <p>
+          Mathify offers optional rewarded advertisements through the Google
+          Mobile Ads SDK. Users may choose to watch an advertisement to receive
+          an in-app reward.
+        </p>
+
+        <p>
+          Mathify requests non-personalized advertisements and configures its
+          advertising requests as child-directed, under-age-of-consent, and
+          limited to a general-audience content rating.
+        </p>
+
+        <p>
+          When the advertising service is used, Google Mobile Ads may
+          automatically process information such as:
+        </p>
+
+        <ul>
+          <li>
+            Your IP address, which may be used to estimate a general location
+          </li>
+          <li>
+            App launches, taps, advertisement views, and other app or
+            advertisement interactions
+          </li>
+          <li>
+            Device, application, and SDK diagnostic information
+          </li>
+          <li>
+            App Set ID and other device or account identifiers
+          </li>
+          <li>
+            Information used for advertising, analytics, security, and fraud
+            prevention
+          </li>
+        </ul>
+
+        <p>
+          Mathify’s Android configuration blocks access to the Android
+          Advertising ID permission. Google may still process other identifiers
+          and technical information necessary to provide its services.
+        </p>
+
+        <p>
+          Google’s processing of information is governed by its own policies.
+          You can learn more by reading:
+        </p>
+
+        <ul>
+          <li>
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Privacy Policy
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="https://policies.google.com/technologies/partner-sites"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              How Google uses information from apps that use its services
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="https://developers.google.com/admob/android/privacy/play-data-disclosure"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Mobile Ads data disclosure
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="consent">
+        <h2>4. Advertising Consent</h2>
+
+        <p>
+          Where required, Mathify uses Google’s consent system before
+          requesting advertisements. The available consent choices may depend
+          on your country, age, and applicable privacy laws.
+        </p>
+
+        <p>
+          If consent information is unavailable or an advertisement cannot
+          legally be requested, the rewarded-ad feature may remain unavailable.
+          Mathify’s primary learning, quiz, game, and calculator features can be
+          used without watching rewarded advertisements.
+        </p>
+      </section>
+
+      <section id="update-checks">
+        <h2>5. Application Update Checks</h2>
+
+        <p>
+          On Android, Mathify may connect to a remotely hosted configuration
+          file to determine whether an important application update is
+          available.
+        </p>
+
+        <p>
+          The hosting provider may receive ordinary technical request
+          information, such as an IP address, request time, and device or
+          browser request details. Mathify does not use this update request to
+          create a personal user profile.
+        </p>
+      </section>
+
+      <section id="usage">
+        <h2>6. How Information Is Used</h2>
+
+        <p>Information handled through Mathify is used to:</p>
+
+        <ul>
+          <li>Provide quizzes, games, calculations, and learning history</li>
+          <li>Calculate scores and learning-progress statistics</li>
+          <li>Save app progress locally on your device</li>
+          <li>Manage optional rewarded advertisements and rewards</li>
+          <li>Display important application update notices</li>
+          <li>Maintain application security, reliability, and performance</li>
+        </ul>
+      </section>
+
+      <section id="sharing">
+        <h2>7. Sharing and Sale of Information</h2>
+
+        <p>
+          We do not sell your personal information.
+        </p>
+
+        <p>
+          Mathify does not send your locally stored learning history,
+          calculator history, scores, or game progress to us.
+        </p>
+
+        <p>
+          Limited technical information may be processed by service providers
+          such as Google when providing advertisements and consent services, or
+          by the hosting provider when Mathify checks for an application
+          update. These providers process information according to their own
+          privacy policies and legal obligations.
+        </p>
+      </section>
+
+      <section id="retention">
+        <h2>8. Data Retention and Deletion</h2>
+
+        <p>
+          Information stored locally by Mathify remains on your device until
+          you:
+        </p>
+
+        <ul>
+          <li>
+            Delete individual history entries where Mathify provides that
+            option
+          </li>
+          <li>Clear the relevant history from within Mathify</li>
+          <li>Clear Mathify’s application data through your device settings</li>
+          <li>Uninstall Mathify from your device</li>
+        </ul>
+
+        <p>
+          Mathify does not provide user accounts and does not maintain a
+          separate server-side copy of your learning history.
+        </p>
+
+        <p>
+          Information processed by third-party providers is retained according
+          to those providers’ respective privacy and retention policies.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>9. Children’s Privacy</h2>
+
+        <p>
+          Mathify is designed to be suitable for learners, including children.
+          The app does not knowingly ask children to submit personal
+          information or create an account.
+        </p>
+
+        <p>
+          Advertisements are requested as non-personalized, child-directed,
+          under-age-of-consent, and limited to general-audience content.
+        </p>
+
+        <p>
+          A parent or guardian who has a privacy concern or believes that a
+          child’s personal information has been handled improperly may contact
+          us using the information provided below.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>10. Security</h2>
+
+        <p>
+          Locally stored information is protected by the security features of
+          your device and operating system. Network connections used for
+          advertisements, consent, and update checks use secure HTTPS
+          connections where supported.
+        </p>
+
+        <p>
+          No method of electronic storage or transmission is completely secure.
+          Therefore, absolute security cannot be guaranteed.
+        </p>
+      </section>
+
+      <section id="choices">
+        <h2>11. Your Privacy Choices</h2>
+
+        <p>You may:</p>
+
+        <ul>
+          <li>Use Mathify without creating an account</li>
+          <li>Avoid using the optional rewarded-ad feature</li>
+          <li>
+            Make choices through the consent form when it is presented to you
+          </li>
+          <li>Delete available history from within Mathify</li>
+          <li>Clear all Mathify data through your device settings</li>
+          <li>Uninstall Mathify to remove its locally stored information</li>
+          <li>Contact us with questions about your privacy</li>
+        </ul>
+      </section>
+
+      <section id="external-services">
+        <h2>12. External Services and Links</h2>
+
+        <p>
+          Mathify may open an external service such as Google Play or your email
+          application. Once you leave Mathify, the privacy policy and practices
+          of the external service apply.
+        </p>
+
+        <p>
+          If you voluntarily email the developer, your email address, message,
+          and any information you include will be used to respond to your
+          inquiry and maintain necessary support records.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>13. Changes to This Privacy Policy</h2>
+
+        <p>
+          We may update this Privacy Policy when Mathify’s features,
+          third-party services, or legal requirements change. The updated
+          policy will be published on this page with a revised effective date.
+        </p>
+
+        <p>
+          You are encouraged to review this Privacy Policy periodically for
+          changes.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>14. Contact Us</h2>
+
+        <p>
+          If you have questions, concerns, or requests regarding this Privacy
+          Policy, contact the Mathify developer:
+        </p>
+
+        <div class="contact-card">
+          <div class="contact-row">
+            <span class="contact-label">Developer</span>
+            <span>Suraj</span>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-label">Application</span>
+            <span>Mathify</span>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-label">Email</span>
+            <span>
+              <a href="mailto:edev.suraj@gmail.com">
+                edev.suraj@gmail.com
+              </a>
+            </span>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mathify. All rights reserved.</p>
+  </footer>
+</body>
+</html>
